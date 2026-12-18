@@ -11,11 +11,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate synthetic test folders
+        run: |
+          pip install -r requirements-dev.txt
+          python tools/make_test_folders.py
+          python tools/export_expected.py
+
       - name: Configure
         run: cmake -S . -B build
 
       - name: Build (Release)
         run: cmake --build build --config Release --parallel
+
+      - name: Core tests (MSVC)
+        run: ctest --test-dir build -C Release --output-on-failure
 
       - name: Check that the executable exists
         shell: pwsh
@@ -30,3 +43,28 @@ jobs:
           name: Barline-windows
           path: build/Barline_artefacts/Release/Barline.exe
           if-no-files-found: error
+
+  core-tests-linux:
+    # Só o núcleo (sem JUCE): roda rápido e acusa regressão nas regras de checagem.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate synthetic test folders
+        run: |
+          pip install -r requirements-dev.txt
+          python tools/make_test_folders.py
+          python tools/verify_test_folders.py
+          python tools/export_expected.py
+
+      - name: Configure and build the core
+        run: |
+          cmake -S . -B build -DBARLINE_BUILD_APP=OFF -DCMAKE_BUILD_TYPE=Release
+          cmake --build build --parallel
+
+      - name: Run core tests
+        run: ctest --test-dir build --output-on-failure

@@ -1,0 +1,488 @@
+{
+  "source_folder_name": "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix",
+  "allowed_groups": [
+    "Drums",
+    "Bass",
+    "Melodic",
+    "Atmosphere",
+    "Vocals",
+    "Unclassified"
+  ],
+  "reference_mix": "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Master.wav",
+  "common_prefix": "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_",
+  "status": "DRAFT - grupos propostos por Claude; confirmar os marcados 'to_confirm'",
+  "files": {
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Break Beat.wav": {
+      "group": "Drums",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Clap FX.wav": {
+      "group": "Drums",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Claps Drop.wav": {
+      "group": "Drums",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Crash.wav": {
+      "group": "Drums",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_DRUMS BUS.wav": {
+      "group": "Drums",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Fill 01.wav": {
+      "group": "Drums",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Fill 02.wav": {
+      "group": "Drums",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Kick.wav": {
+      "group": "Drums",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Rides Drop.wav": {
+      "group": "Drums",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Rides.wav": {
+      "group": "Drums",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Snare.wav": {
+      "group": "Drums",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Top Loop.wav": {
+      "group": "Drums",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_BASS BUS.wav": {
+      "group": "Bass",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Bass_2.wav": {
+      "group": "Bass",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Bass.wav": {
+      "group": "Bass",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Reese.wav": {
+      "group": "Bass",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Sub Bass.wav": {
+      "group": "Bass",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Sub Drop.wav": {
+      "group": "Bass",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Brass.wav": {
+      "group": "Melodic",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_LIGHTS GO OUT LEAD SYNTHS.wav": {
+      "group": "Melodic",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_PLUCK BUS.wav": {
+      "group": "Melodic",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Pluck_2.wav": {
+      "group": "Melodic",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Pluck.wav": {
+      "group": "Melodic",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Strings.wav": {
+      "group": "Melodic",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_SYNTHS BUS.wav": {
+      "group": "Melodic",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Atmos 01.wav": {
+      "group": "Atmosphere",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Atmos 02.wav": {
+      "group": "Atmosphere",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_FX BUS.wav": {
+      "group": "Atmosphere",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Laser FX.wav": {
+      "group": "Atmosphere",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Reverb.wav": {
+      "group": "Atmosphere",
+      "group_status": "to_confirm",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Riser.wav": {
+      "group": "Atmosphere",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Sweep FX.wav": {
+      "group": "Atmosphere",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Uplifter 01.wav": {
+      "group": "Atmosphere",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Uplifter 02.wav": {
+      "group": "Atmosphere",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Main Vox.wav": {
+      "group": "Vocals",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Vocal Reverse.wav": {
+      "group": "Vocals",
+      "group_status": "proposed",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    },
+    "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Master.wav": {
+      "group": null,
+      "role": "reference_mix",
+      "format": {
+        "sample_rate": 44100,
+        "bit_depth": 24,
+        "channels": 2,
+        "frames": 9178312,
+        "duration_s": 208.125,
+        "float": false
+      }
+    }
+  },
+  "issues": [
+    {
+      "file": "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Clap FX.wav",
+      "type": "dual_mono",
+      "detail": {}
+    },
+    {
+      "file": "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Kick.wav",
+      "type": "dual_mono",
+      "detail": {}
+    },
+    {
+      "file": "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Sub Bass.wav",
+      "type": "dual_mono",
+      "detail": {}
+    },
+    {
+      "file": "John Summit - LIGHTS GO OUT (Gavin Fieller Remix) - Mix_Sub Drop.wav",
+      "type": "dual_mono",
+      "detail": {}
+    }
+  ],
+  "notes": [
+    "Todos os stems: 24-bit/44.1k/estéreo/3:28 (export do FL Studio).",
+    "dual_mono real: Kick, Sub Bass, Sub Drop, Clap FX (esperado em export do FL; considerar aviso leve, não erro).",
+    "Sem clipping nos stems; Master toca 0 dBFS (25 amostras).",
+    "Alinhamento vs Master: nenhum achado confiável (stems esparsos têm correlação <0.15 e não são verificáveis)."
+  ]
+}

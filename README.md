@@ -4,7 +4,7 @@ Preparador de stems para Windows. Você solta a pasta de stems, o Barline diagno
 
 Stack: C++20 + JUCE de ponta a ponta. Python só para ferramentas de teste.
 
-Status: Etapa 0 (preparação). O app só abre uma janela vazia; o código do núcleo começa na Etapa 1.
+Status: Etapa 1 (núcleo de áudio). O núcleo em C++ (leitura de WAV, checagens e alinhamento) já reproduz o gabarito das 12 pastas sintéticas; o app ainda só abre uma janela vazia.
 
 ## Compilar no Windows
 
@@ -24,10 +24,13 @@ O workflow `.github/workflows/windows-build.yml` compila em um Windows limpo a c
 
 | Pasta | Conteúdo |
 |---|---|
-| `Source/` | código do app (C++/JUCE) |
+| `Source/Core/` | núcleo de áudio em C++ puro, sem JUCE: leitor de WAV, checagens da pasta, alinhamento (FFT) |
+| `Source/Main.cpp` | app (C++/JUCE) |
+| `Source/Cli/` | `barline_check`: analisa uma pasta pela linha de comando |
+| `Tests/` | testes do núcleo contra o gabarito |
 | `data/name_dictionary.json` | dicionário de nomes (inglês e português) para os 5 grupos, com as regras de normalização |
 | `docs/export_spec.md` | padrão de nome da exportação e formato do relatório |
-| `tools/` | geração e conferência de pastas de teste (Python) |
+| `tools/` | (minúscula) geração e conferência de pastas de teste (Python) |
 | `test_data/synthetic/` | pastas sintéticas geradas (não vão para o git) |
 | `test_data/real/` | gabaritos das suas pastas reais (os WAV reais não vão para o git) |
 
@@ -52,6 +55,24 @@ python tools/scan_real_folder.py "D:\Projetos\Musica\Stems"
 Tipos de erro do gabarito: `length_mismatch`, `sample_rate_mismatch`, `bit_depth_mismatch`, `clipping`, `silent`, `empty_file`, `duplicate`, `dual_mono`, `misaligned_start`.
 
 As regras de detecção do verificador em Python são a referência que o C++ da Etapa 1 deve reproduzir (ver `docs/export_spec.md`, seção 4).
+
+## Núcleo e testes em C++
+
+O núcleo (`barline_core`) não depende do JUCE. Para compilar só ele e rodar os testes (rápido, sem baixar o JUCE):
+
+```powershell
+python tools/make_test_folders.py
+python tools/export_expected.py
+cmake -S . -B build-core -DBARLINE_BUILD_APP=OFF
+cmake --build build-core --config Release --parallel
+ctest --test-dir build-core -C Release --output-on-failure
+```
+
+O teste confere que cada pasta sintética produz exatamente os achados do gabarito (nem a mais, nem a menos). Para analisar uma pasta real:
+
+```powershell
+.\build-core\Release\barline_check.exe "D:\Projetos\Musica\Stems" --reference Master
+```
 
 ## Primeiro commit
 
